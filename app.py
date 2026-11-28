@@ -35,7 +35,7 @@ DEFAULT_MENU = {
     "drinks": [
         {"name": "Trà sữa trân châu", "price": 30000, "image": "https://png.pngtree.com/png-vector/20230417/ourmid/pngtree-milk-tea-transparent-glass-png-image_6711424.png"},
         {"name": "Hồng trà sữa", "price": 28000, "image": "https://cdn.tgdd.vn/2021/11/CookRecipe/GalleryStep/thanh-pham-146.jpg"},
-        {"name": "Trà sữa matcha", "price": 35000, "image": ""},
+        {"name": "Trà sữa matcha", "price": 35000, "image": "https://horecavn.com/wp-content/uploads/2024/05/matcha-sua-dua-tran-chau-duong-den-ly-500ml_20240527105009.jpg"},
         {"name": "Sữa tươi trân châu đường đen", "price": 38000, "image": ""},
         {"name": "Trà đào cam sả", "price": 35000, "image": ""},
         {"name": "Trà vải", "price": 32000, "image": ""},
