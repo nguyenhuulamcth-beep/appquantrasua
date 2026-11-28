@@ -37,7 +37,7 @@ DEFAULT_MENU = {
         {"name": "Hồng trà sữa", "price": 28000, "image": "https://cdn.tgdd.vn/2021/11/CookRecipe/GalleryStep/thanh-pham-146.jpg"},
         {"name": "Trà sữa matcha", "price": 35000, "image": "https://horecavn.com/wp-content/uploads/2024/05/matcha-sua-dua-tran-chau-duong-den-ly-500ml_20240527105009.jpg"},
         {"name": "Sữa tươi trân châu đường đen", "price": 38000, "image": ""},
-        {"name": "Trà đào cam sả", "price": 35000, "image": ""},
+        {"name": "Trà đào cam sả", "price": 35000, "image": "https://lypham.vn/wp-content/uploads/2024/09/cach-lam-tra-dao-cam-sa.jpg"},
         {"name": "Trà vải", "price": 32000, "image": ""},
         {"name": "Trà chanh", "price": 22000, "image": ""},
         {"name": "Cà phê sữa", "price": 25000, "image": ""},
