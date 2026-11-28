@@ -33,7 +33,7 @@ ICE_OPTIONS = ["Không đá", "Ít đá", "Đá vừa", "Nhiều đá", "Đá ri
 
 DEFAULT_MENU = {
     "drinks": [
-        {"name": "Trà sữa trân châu", "price": 30000, "image": ""},
+        {"name": "Trà sữa trân châu", "price": 30000, "image": "https://png.pngtree.com/png-vector/20230417/ourmid/pngtree-milk-tea-transparent-glass-png-image_6711424.png"},
         {"name": "Hồng trà sữa", "price": 28000, "image": ""},
         {"name": "Trà sữa matcha", "price": 35000, "image": ""},
         {"name": "Sữa tươi trân châu đường đen", "price": 38000, "image": ""},
